@@ -1,0 +1,23 @@
+{
+  "name": "ruflo-perplexity",
+  "description": "Perplexity AI search integration for Ruflo: ground multi-agent reasoning in live web search, RAG-augmented retrieval, and citation-rich responses via the Perplexity API.",
+  "version": "0.1.0",
+  "author": {
+    "name": "ninadacads",
+    "url": "https://github.com/ninadacads"
+  },
+  "homepage": "https://github.com/ninadacads/ruflo-perplexity",
+  "license": "MIT",
+  "keywords": [
+    "ruflo",
+    "perplexity",
+    "search",
+    "web-search",
+    "rag",
+    "retrieval",
+    "grounding",
+    "citations",
+    "sonar",
+    "multi-agent"
+  ]
+}
